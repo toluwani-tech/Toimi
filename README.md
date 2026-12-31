@@ -4,11 +4,7 @@ Finnish-language SaaS platform for tradespeople: an AI business-starter advisor,
 management (CRM), quoting, job/schedule tracking, invoicing with payment tracking (incl.
 credit notes and estimated late-fee interest), expense tracking, business reports, an
 in-app AI copilot, and a platform-wide admin dashboard.
-This repo currently covers **Phase 0 (foundation)** through **Module 13 (Admin
-Dashboard)**, plus follow-ups to Invoices (credit notes, late-fee interest) and Reports
-(CSV export, date-range picker) — see
-[twinkling-knitting-moth.md](../.claude/plans/twinkling-knitting-moth.md) for the full
-phased plan and roadmap of the remaining modules.
+It covers everything from sign-up to the admin dashboard, including credit notes, late-fee interest, CSV export and date ranges in reports.
 
 ## Stack
 
@@ -197,10 +193,10 @@ src/
     jobs/                         — status transitions, schemas
     invoices/                     — status transitions (incl. derived overdue), schemas, PDF generation,
                                      credit-note PDF generation, late-fee interest estimate
-    expenses/                     — schema (no status workflow — see plan doc for why)
+    expenses/                     — schema (no status workflow)
     reports/                     — pure aggregation functions (monthly buckets, category sums)
     copilot/                     — business-data snapshot, system prompt, OpenAI wrapper
-prisma/schema.prisma              — data model (see plan doc for why receipt photo
+prisma/schema.prisma              — data model (receipt photo
                                      upload/S3 isn't modeled yet)
 e2e/                              — Playwright specs
 scripts/verify.mjs                — browser-driven smoke check (see Testing above)
